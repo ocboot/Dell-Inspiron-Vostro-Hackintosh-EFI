@@ -1,0 +1,282 @@
+{
+  "repo": "Dell-Inspiron-Vostro-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Dell Inspiron Vostro",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Inspiron Vostro (37 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "dell",
+    "inspiron",
+    "vostro"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 3443 3543 5749",
+      "slug": "dell-inspiron-3443-3543-5749-efi",
+      "title_en": "Dell Inspiron 3443 3543 5749",
+      "folder": "Dell-Inspiron-3443-3543-5749",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 3458 3558",
+      "slug": "dell-inspiron-3458-3558-efi",
+      "title_en": "Dell Inspiron 3458 3558",
+      "folder": "Dell-Inspiron-3458-3558",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 3467 3567",
+      "slug": "dell-inspiron-3467-3567-efi",
+      "title_en": "Dell Inspiron 3467 3567",
+      "folder": "Dell-Inspiron-3467-3567",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 3468 3568",
+      "slug": "dell-inspiron-3468-3568-efi",
+      "title_en": "Dell Inspiron 3468 3568",
+      "folder": "Dell-Inspiron-3468-3568",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 3476 3576 Vostro 3478 3578",
+      "slug": "dell-inspiron-3476-3576-vostro-3478-3578-efi",
+      "title_en": "Dell Inspiron 3476 3576 Vostro 3478 3578",
+      "folder": "Dell-Inspiron-3476-3576-Vostro-3478-3578",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5280",
+      "slug": "dell-inspiron-5280-efi",
+      "title_en": "Dell Inspiron 5280",
+      "folder": "Dell-Inspiron-5280",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5370 - Vostro 5370 5471",
+      "slug": "dell-inspiron-5370-vostro-5370-5471-efi",
+      "title_en": "Dell Inspiron 5370 - Vostro 5370 5471",
+      "folder": "Dell-Inspiron-5370-Vostro-5370-5471",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5390 - Vostro 5390",
+      "slug": "dell-inspiron-5390-vostro-5390-efi",
+      "title_en": "Dell Inspiron 5390 - Vostro 5390",
+      "folder": "Dell-Inspiron-5390-Vostro-5390",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5391 7391 Vostro 5391",
+      "slug": "dell-inspiron-5391-7391-vostro-5391-efi",
+      "title_en": "Dell Inspiron 5391 7391 Vostro 5391",
+      "folder": "Dell-Inspiron-5391-7391-Vostro-5391",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5421",
+      "slug": "dell-inspiron-5421-efi",
+      "title_en": "Dell Inspiron 5421",
+      "folder": "Dell-Inspiron-5421",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5437 5537 3537 3737 5737",
+      "slug": "dell-inspiron-5437-5537-3537-3737-5737-efi",
+      "title_en": "Dell Inspiron 5437 5537 3537 3737 5737",
+      "folder": "Dell-Inspiron-5437-5537-3537-3737-5737",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5448 5443 5543 5548",
+      "slug": "dell-inspiron-5448-5443-5543-5548-efi",
+      "title_en": "Dell Inspiron 5448 5443 5543 5548",
+      "folder": "Dell-Inspiron-5448-5443-5543-5548",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5458 5558 5758",
+      "slug": "dell-inspiron-5458-5558-5758-efi",
+      "title_en": "Dell Inspiron 5458 5558 5758",
+      "folder": "Dell-Inspiron-5458-5558-5758",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5480 5488 5482 5580 5582 Vostro 5481 5581",
+      "slug": "dell-inspiron-5480-5488-5482-5580-5582-vostro-5481-5581-efi",
+      "title_en": "Dell Inspiron 5480 5488 5482 5580 5582 Vostro 5481 5581",
+      "folder": "Dell-Inspiron-5480-5488-5482-5580-5582-Vostro-5481-5581",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5490 5498 5590 5598 Vostro 5490 5590",
+      "slug": "dell-inspiron-5490-5498-5590-5598-vostro-5490-5590-efi",
+      "title_en": "Dell Inspiron 5490 5498 5590 5598 Vostro 5490 5590",
+      "folder": "Dell-Inspiron-5490-5498-5590-5598-Vostro-5490-5590",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5493 5593",
+      "slug": "dell-inspiron-5493-5593-efi",
+      "title_en": "Dell Inspiron 5493 5593",
+      "folder": "Dell-Inspiron-5493-5593",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5521 3521 5721 3721 Vostro 2521",
+      "slug": "dell-inspiron-5521-3521-5721-3721-vostro-2521-efi",
+      "title_en": "Dell Inspiron 5521 3521 5721 3721 Vostro 2521",
+      "folder": "Dell-Inspiron-5521-3521-5721-3721-Vostro-2521",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5557 5559 5459 5759",
+      "slug": "dell-inspiron-5557-5559-5459-5759-efi",
+      "title_en": "Dell Inspiron 5557 5559 5459 5759",
+      "folder": "Dell-Inspiron-5557-5559-5459-5759",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5567 5767",
+      "slug": "dell-inspiron-5567-5767-efi",
+      "title_en": "Dell Inspiron 5567 5767",
+      "folder": "Dell-Inspiron-5567-5767",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5570 5770",
+      "slug": "dell-inspiron-5570-5770-efi",
+      "title_en": "Dell Inspiron 5570 5770",
+      "folder": "Dell-Inspiron-5570-5770",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 5583 5584",
+      "slug": "dell-inspiron-5583-5584-efi",
+      "title_en": "Dell Inspiron 5583 5584",
+      "folder": "Dell-Inspiron-5583-5584",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7348",
+      "slug": "dell-inspiron-7348-efi",
+      "title_en": "Dell Inspiron 7348",
+      "folder": "Dell-Inspiron-7348",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7378 7579 7779",
+      "slug": "dell-inspiron-7378-7579-7779-efi",
+      "title_en": "Dell Inspiron 7378 7579 7779",
+      "folder": "Dell-Inspiron-7378-7579-7779",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7447",
+      "slug": "dell-inspiron-7447-efi",
+      "title_en": "Dell Inspiron 7447",
+      "folder": "Dell-Inspiron-7447",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7460 7560 Vostro 5568 5468 ",
+      "slug": "dell-inspiron-7460-7560-vostro-5568-5468-efi",
+      "title_en": "Dell Inspiron 7460 7560 Vostro 5568 5468",
+      "folder": "Dell-Inspiron-7460-7560-Vostro-5568-5468",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7472 7572",
+      "slug": "dell-inspiron-7472-7572-efi",
+      "title_en": "Dell Inspiron 7472 7572",
+      "folder": "Dell-Inspiron-7472-7572",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7500 7501 Vostro 7500",
+      "slug": "dell-inspiron-7500-7501-vostro-7500-efi",
+      "title_en": "Dell Inspiron 7500 7501 Vostro 7500",
+      "folder": "Dell-Inspiron-7500-7501-Vostro-7500",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7520 7720",
+      "slug": "dell-inspiron-7520-7720-efi",
+      "title_en": "Dell Inspiron 7520 7720",
+      "folder": "Dell-Inspiron-7520-7720",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7537",
+      "slug": "dell-inspiron-7537-efi",
+      "title_en": "Dell Inspiron 7537",
+      "folder": "Dell-Inspiron-7537",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7567 7467 - 7000 Gaming",
+      "slug": "dell-inspiron-7567-7467-7000-gaming-efi",
+      "title_en": "Dell Inspiron 7567 7467 - 7000 Gaming",
+      "folder": "Dell-Inspiron-7567-7467-7000-Gaming",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7577 - Vostro 7570",
+      "slug": "dell-inspiron-7577-vostro-7570-efi",
+      "title_en": "Dell Inspiron 7577 - Vostro 7570",
+      "folder": "Dell-Inspiron-7577-Vostro-7570",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7580",
+      "slug": "dell-inspiron-7580-efi",
+      "title_en": "Dell Inspiron 7580",
+      "folder": "Dell-Inspiron-7580",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7590 7591 - Vostro 7590",
+      "slug": "dell-inspiron-7590-7591-vostro-7590-efi",
+      "title_en": "Dell Inspiron 7590 7591 - Vostro 7590",
+      "folder": "Dell-Inspiron-7590-7591-Vostro-7590",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Inspiron 7737",
+      "slug": "dell-inspiron-7737-efi",
+      "title_en": "Dell Inspiron 7737",
+      "folder": "Dell-Inspiron-7737",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Vostro 3459 3559",
+      "slug": "dell-vostro-3459-3559-efi",
+      "title_en": "Dell Vostro 3459 3559",
+      "folder": "Dell-Vostro-3459-3559",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Vostro 5459",
+      "slug": "dell-vostro-5459-efi",
+      "title_en": "Dell Vostro 5459",
+      "folder": "Dell-Vostro-5459",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/Inspiron Vostro/Vostro 5470",
+      "slug": "dell-vostro-5470-efi",
+      "title_en": "Dell Vostro 5470",
+      "folder": "Dell-Vostro-5470",
+      "version": "1.0.8"
+    }
+  ]
+}
